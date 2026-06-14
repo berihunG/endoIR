@@ -1,0 +1,14 @@
+id,title,language,category,source,content
+DOC00001,የጤና መረጃ,Amharic,Health,Demo Dataset,ጤና ለሰው ሕይወት በጣም አስፈላጊ ነው። የተሻለ ምግብ፣ ንጽህና እና የሕክምና አገልግሎት ጤናን ያበረታታሉ።
+DOC00002,የትምህርት ሚና,Amharic,Education,Demo Dataset,ትምህርት የማህበረሰብ እድገት መሠረት ነው። ተማሪዎች በመረጃ ፍለጋ ስርዓት በፍጥነት ዕውቀት ሊያገኙ ይችላሉ።
+DOC00003,ቡና እና ኢትዮጵያ,Amharic,Culture,Demo Dataset,ኢትዮጵያ በቡና ምርት፣ ቡና ባህል እና ቡና ወጪ ንግድ በዓለም የታወቀች ናት።
+DOC00004,ላሊበላ ታሪካዊ ቦታ,Amharic,History,Demo Dataset,ላሊበላ በድንጋይ የተቀረጹ ቤተክርስቲያናት የሚታወቅ የኢትዮጵያ ታሪካዊ እና ባህላዊ ቦታ ነው።
+DOC00005,ሓበሬታ ጥዕና,Tigrigna,Health,Demo Dataset,ጥዕና ንህይወት ሰብ ኣገዳሲ እዩ። ጽሬት፣ ጽቡቕ መግቢ እና ሕክምና ጥዕና የደልድሉ።
+DOC00006,Barnoota fi Qorannoo,Afaan Oromo,Education,Demo Dataset,Barnootni bu'uura guddina hawaasaati. Barattoonni fi qorattoonni odeeffannoo afaan isaaniin barbaadu.
+DOC00007,Buna Itoophiyaa,Afaan Oromo,Culture,Demo Dataset,"Itoophiyaan buna, aadaa bunaatii fi daldala bunaatiin addunyaa irratti beekamti."
+DOC00008,የጉራጌኛ ማህበረሰብ መረጃ,Guragegna,Culture,Demo Dataset,ጉራጌኛ ቋንቋ የማህበረሰብ ባህልን እና ዕውቀትን ለማስተላለፍ ይጠቅማል።
+DOC00009,Wolaytgna Timirte,Wolaytgna,Education,Demo Dataset,"Wolaytgna doonan timirte, payyatetta, goshsha gishshi eranchchata shiishshanaw maaddiya oosuwa koshshiya."
+DOC00010,Macluumaad Caafimaad,Soomaaligna,Health,Demo Dataset,"Caafimaadku waa muhiim nolosha bulshada. Nadaafadda, cunto fiican iyo adeeg caafimaad ayaa kor u qaada caafimaadka."
+DOC00011,Qafar Af Kee Baritto,Afar,Education,Demo Dataset,Qafar af barittoh addat geytimta ayfaf kee meqe macluumaati. Barittoh macluumaati baxaabaxsa le marih fayda le.
+DOC00012,Qafar Qaafiyat Macluumaati,Afar,Health,Demo Dataset,"Qaafiyat ummatta fayda le gexsit kinni. Namma meqe qaafiyat geytam takkeh innah fayo, nadaafa kee meqe quusi faxximta."
+DOC00013,Qafar Aada Kee Daddos,Afar,Culture,Demo Dataset,"Qafar ummatta aada, af kee daddos kee baxaabaxsa le qangara elle geytimta. Qafar af digitalk fanah geytimam faxximta."

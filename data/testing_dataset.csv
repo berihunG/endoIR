@@ -1,0 +1,15 @@
+testID,query,language,category,relevant_doc_ids,description
+TQ00001,qaafiyat health,Afar,Health,DOC00004,Afar health retrieval test
+TQ00002,baritto education,Afar,Education,DOC00004,Afar education/context retrieval test
+TQ00003,fayyaa health,Afaan Oromo,Health,DOC00006,Afaan Oromo health/context retrieval test
+TQ00004,barnoota education,Afaan Oromo,Education,DOC00006,Afaan Oromo education retrieval test
+TQ00005,ጤና ሕክምና,Amharic,Health,DOC00001,Amharic health retrieval test
+TQ00006,ቡና ባህል,Amharic,Culture,DOC00003,Amharic coffee and culture retrieval test
+TQ00007,ጉራጌኛ እግዘር,Guragegna,Religious,"DOC00014,DOC00015,DOC00016,DOC00017,DOC00018,DOC00019,DOC00020,DOC00021,DOC00022,DOC00023",Guragegna religious retrieval test
+TQ00008,ኢየሱስ ወግ,Guragegna,Religious,"DOC00026,DOC00027,DOC00028,DOC00029,DOC00030,DOC00031,DOC00032,DOC00033",Guragegna Jesus story retrieval test
+TQ00009,caafimaad health,Soomaaligna,Health,DOC00010,Soomaaligna health retrieval test
+TQ00010,waxbarasho education,Soomaaligna,Education,DOC00010,Soomaaligna education/context retrieval test
+TQ00011,ጥዕና health,Tigrigna,Health,DOC00005,Tigrigna health retrieval test
+TQ00012,ትምህርቲ education,Tigrigna,Education,DOC00005,Tigrigna education/context retrieval test
+TQ00013,Wolaytgna timirte,Wolaytgna,Education,DOC00009,Wolaytgna education retrieval test
+TQ00014,payyatetta health,Wolaytgna,Health,DOC00009,Wolaytgna health/context retrieval test

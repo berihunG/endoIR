@@ -1,0 +1,9 @@
+streamlit
+pandas
+rank-bm25
+scikit-learn
+deep-translator
+requests
+beautifulsoup4
+openpyxl
+matplotlib

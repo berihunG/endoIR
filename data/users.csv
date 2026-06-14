@@ -1,0 +1,4 @@
+userID,name,username,email,password_hash,role
+USR00001,System Administrator,admin,admin@endoir.local,240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9,Admin
+USR00002,Content Provider,provider,provider@endoir.local,9b2c10630357580c811cc0ffa701ac91901c9075b00dd0e0c9cb240b7b27f898,Content Provider
+USR00003,End User,enduser,enduser@endoir.local,e3831833be4efcd6127aec4c51db6a028135a04cc56c8bb5332fc15413536236,End User
